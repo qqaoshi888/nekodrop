@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-26T17:34:13Z",
-  "total_downloads": 1,
-  "active_downloads": 1,
+  "updated_at": "2026-12-27T08:02:18Z",
+  "total_downloads": 2,
+  "active_downloads": 2,
   "archived_downloads": 0,
   "releases": [
+    {
+      "tag": "v3.7.2",
+      "name": "v3.7.2 (Preview)",
+      "prerelease": true,
+      "published_at": "2026-12-27T08:02:17Z",
+      "downloads": 0,
+      "archived": false
+    },
     {
       "tag": "v3.7.1",
       "name": "v3.7.1 (Preview)",
       "prerelease": true,
       "published_at": "2026-12-26T17:34:12Z",
-      "downloads": 0,
+      "downloads": 1,
       "archived": false
     },
     {
